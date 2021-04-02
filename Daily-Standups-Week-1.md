@@ -7,7 +7,7 @@
 * Began Revature training process.
 * Introduced to ScrumBan methodology.
 ### Tyler
-* 
+* Caught up to speed about Salesforce and Revature
 ### Nate
 * 
 # Tuesday 3/30
@@ -67,6 +67,4 @@
 ### Tyler
 * 
 ### Nate
-* Continued implementing security, recreated roles to use salesforce licenses. Still causes issues with implementation.
-* Roadblock: Master-detail relationship restrictions. Cannot make a queue that uses detail records. 
-* Begun refactoring object with relationship restrictions that inhibit use. 
+* 
