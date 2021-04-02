@@ -1,8 +1,6 @@
 03/29:
 
 03/30:
-*Began working on Project 0
-1. Developed Project 0 ERD.
 
 03/31:
 * Continued to work on Project 0.
