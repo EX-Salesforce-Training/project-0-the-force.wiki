@@ -64,7 +64,10 @@
 
 # Friday 4/02
 ### Alex
-* 
+* Completed redesign of ERD with assistance of team
+* Roadblock - Had considerable uncertainty regarding some of the relationships between objects - was able to resolve through assistance of team and 
+    mgmt - at this point though project behind schedule
+* Roadblock - is it possible to have records in one object auto-populate as the options in a picklist field for another object?
 ### Moises
 * Basically finished the Implementation of my ERD onto my salesforce org, reviewed my fields/relationships to make sure it all made sense and the records contained all the data that pertains to them as well as started beginning stages of security implementation (profiles, permission sets, roles, users)
 ### Dominic
