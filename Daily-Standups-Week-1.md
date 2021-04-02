@@ -16,7 +16,8 @@
 ### Moises
 * 
 ### Dominic
-* 
+* Began working on Project 0
+* Developed Project 0 ERD.
 ### Tyler
 * 
 ### Nate
