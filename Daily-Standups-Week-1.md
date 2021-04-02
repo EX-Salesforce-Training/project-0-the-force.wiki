@@ -63,9 +63,9 @@
 ### Alex
 * 
 ### Moises
-*  Basically finished the Implementation of my ERD onto my salesforce org, reviewed my fields/relationships to make sure it all made sense and the records contained all the data that pertains to them as well as started beginning stages of security implementation (profiles, permission sets, roles, users)
-### Dominic
 * 
+### Dominic
+* Created new template for tracking notes in the GitHub repo Wiki.
 ### Tyler
 * Created user roles and associated hierarchy to begin access control. Continued working on implementation of ERD.
 ### Nate
