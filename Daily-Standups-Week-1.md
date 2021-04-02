@@ -31,7 +31,7 @@
 * 
 ### Nate
 * 
-### Thursday 4/01
+# Thursday 4/01
 ### Alex
 * 
 ### Moises
