@@ -2,7 +2,8 @@
 ### Alex
 * 
 ### Moises
-* 
+* Gained valuable understanding of salesforce and how I can utilize the resources available in trailhead etc. 
+* did research on methodologies and how to utilize agile frameworks
 ### Dominic
 * Began Revature training process.
 * Introduced to ScrumBan methodology.
@@ -15,7 +16,7 @@
 * I was assigned as team lead and scrum master for the week of 3/29 to 4/2.
 * I began trying to flesh out my data model as well as researching common Salesforce model implementation patterns.
 ### Moises
-* 
+* decided which business i wanted to model and began the ERD
 ### Dominic
 * Began working on Project 0
 * Developed Project 0 ERD.
@@ -30,7 +31,7 @@
 * Discussed any roadblocks that have emerged - personal roadblock of needing to rework elements of data model
 * Set personal goal of getting data model v1 completely finished and ~50% of implementation by SOD 4/1
 ### Moises
-* 
+* Finished ERD and began looking at standard objects on my org to see what i can adjust and what needs to be custom
 ### Dominic
 * Continued to work on Project 0.
 * Created custom objects according to ERD.
@@ -47,7 +48,7 @@
 * Still to be completed by tomorrow morning - FINISH IMPLEMENTATION OF DATA MODEL - relationships completed and all fields defined
 * Will need to at least define the broader structure and role hierarchies of potential users - implementation would be great but will have to see how much time allows for
 ### Moises
-* 
+* Finished implementing my objects and relationships but still need to place fields of various types. 
 ### Dominic
 * Continued to work on Project 0.
 * Created custom fields for custom objects.
