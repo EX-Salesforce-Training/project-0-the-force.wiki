@@ -4,7 +4,8 @@
 ### Moises
 * 
 ### Dominic
-* 
+* Began Revature training process.
+* Introduced to ScrumBan methodology.
 ### Tyler
 * 
 ### Nate
