@@ -53,7 +53,9 @@
 ### Tyler
 * 
 ### Nate
-* 
+* Began implementing security by roles.
+* Roadblock: Only one salesforce license is available in playground, causing issues with implementing roles.
+* Began recreating roles and users to take this into account. 
 ### Roadblocks
 * Playgrounds only give one actual "Salesforce" license, so only one user can take on "standard user" roles at a time. This can be circumvented by deactivating users you aren't using. Other profile types like "standard platform user" will not allow users any useful access to the org.
 
