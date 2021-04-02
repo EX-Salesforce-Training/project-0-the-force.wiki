@@ -20,3 +20,36 @@
 * 
 ### Nate
 * 
+# Wednesday 3/31
+### Alex
+* 
+### Moises
+* 
+### Dominic
+* 
+### Tyler
+* 
+### Nate
+* 
+### Thursday 4/01
+### Alex
+* 
+### Moises
+* 
+### Dominic
+* 
+### Tyler
+* 
+### Nate
+* 
+# Friday 4/02
+### Alex
+* 
+### Moises
+* 
+### Dominic
+* 
+### Tyler
+* 
+### Nate
+* 
