@@ -20,7 +20,7 @@
 * Began working on Project 0
 * Developed Project 0 ERD.
 ### Tyler
-* 
+* Learned background material to prepare for completion of project 0
 ### Nate
 * 
 # Wednesday 3/31
@@ -35,7 +35,7 @@
 * Created custom objects according to ERD.
 * Defined relationships between objects. 
 ### Tyler
-* 
+* Completed ERD
 ### Nate
 * 
 # Thursday 4/01
@@ -51,7 +51,7 @@
 * Created custom fields for custom objects.
 * Began implementing security features.
 ### Tyler
-* 
+* Fleshed out fields and relationships with regards to ERD and implementation of data model
 ### Nate
 * Began implementing security by roles.
 * Roadblock: Only one salesforce license is available in playground, causing issues with implementing roles.
@@ -67,7 +67,7 @@
 ### Dominic
 * 
 ### Tyler
-* 
+* Created user roles and associated hierarchy to begin access control. Continued working on implementation of ERD.
 ### Nate
 * Continued implementing security, recreated roles to use salesforce licenses. Still causes issues with implementation.
 * Roadblock: Master-detail relationship restrictions. Cannot make a queue that uses detail records. 
