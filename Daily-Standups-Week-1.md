@@ -41,7 +41,9 @@
 ### Moises
 * 
 ### Dominic
-* 
+* Continued to work on Project 0.
+* Created custom fields for custom objects.
+* Began implementing security features.
 ### Tyler
 * 
 ### Nate
