@@ -1,6 +1,6 @@
 # Monday 3/29
 ### Alex
-* 
+* teams assigned - began thinking about potential data models
 ### Moises
 * Gained valuable understanding of salesforce and how I can utilize the resources available in trailhead etc. 
 * did research on methodologies and how to utilize agile frameworks
