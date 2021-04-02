@@ -22,7 +22,8 @@
 ### Tyler
 * Learned background material to prepare for completion of project 0
 ### Nate
-* 
+* Created Kanban cards with checklist for steps
+* Began creating ERD
 # Wednesday 3/31
 ### Alex
 * Verified that all team members have completed ERD and have begun implementation
