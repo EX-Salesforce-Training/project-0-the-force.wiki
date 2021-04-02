@@ -38,7 +38,8 @@
 ### Tyler
 * Completed ERD
 ### Nate
-* 
+* Created objects in accordance with ERD
+* Roadblock: some standard objects unavailable for playgrounds such as locations
 # Thursday 4/01
 ### Alex
 * Following morning scrum & conversations with management decided to reexamine our team's process & commitment to both Kanban and daily scrum notes
