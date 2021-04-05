@@ -5,8 +5,6 @@
 * 
 ### Dominic
 * 
-### Tyler
-* 
 ### Nate
 * 
 # Tuesday 4/20
@@ -15,8 +13,6 @@
 ### Moises
 * 
 ### Dominic
-* 
-### Tyler
 * 
 ### Nate
 * 
@@ -27,8 +23,6 @@
 * 
 ### Dominic
 * 
-### Tyler
-* 
 ### Nate
 * 
 # Thursday 4/22
@@ -38,8 +32,6 @@
 * 
 ### Dominic
 * 
-### Tyler
-* 
 ### Nate
 * 
 # Friday 4/23
@@ -48,8 +40,6 @@
 ### Moises
 * 
 ### Dominic
-* 
-### Tyler
 * 
 ### Nate
 * 
