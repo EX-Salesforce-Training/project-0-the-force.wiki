@@ -8,7 +8,9 @@
 ### Tyler
 * 
 ### Nate
-* 
+* Finished implementing security with record level access
+* Implemented most of custom UI designs
+* Still need to implement a new lightning app, and find a reason for object types
 # Tuesday 4/06
 ### Alex
 * 
