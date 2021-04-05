@@ -2,7 +2,7 @@
 ### Alex
 * 
 ### Moises
-* 
+* Finished security, ran into an issue with Dynamic Forms in UI customization but still managed to implement the other aspects of UI Customization. Might need to look back and polish my fields as well as some security aspects a little bit given Harvey's feedback. 
 ### Dominic
 * 
 ### Tyler
