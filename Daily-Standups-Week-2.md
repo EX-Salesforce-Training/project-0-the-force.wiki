@@ -6,8 +6,6 @@
 ### Dominic
 * Finished security implementation.
 * Set up user interfaces.
-### Tyler
-* 
 ### Nate
 * Finished implementing security with record level access
 * Implemented most of custom UI designs
@@ -19,8 +17,6 @@
 * 
 ### Dominic
 * 
-### Tyler
-* 
 ### Nate
 * 
 # Wednesday 4/07
@@ -29,8 +25,6 @@
 ### Moises
 * 
 ### Dominic
-* 
-### Tyler
 * 
 ### Nate
 * 
@@ -41,8 +35,6 @@
 * 
 ### Dominic
 * 
-### Tyler
-* 
 ### Nate
 * 
 # Friday 4/09
@@ -51,8 +43,6 @@
 ### Moises
 * 
 ### Dominic
-* 
-### Tyler
 * 
 ### Nate
 * 
