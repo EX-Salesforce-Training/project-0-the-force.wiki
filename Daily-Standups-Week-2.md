@@ -25,13 +25,13 @@
 * 
 # Wednesday 4/07
 ### Alex
-* 
+* Took notes regarding the retrospective
 ### Moises
-* 
+* Completed the GitHub trailhead as well as looked for new trailheads, getting familiar with Git/GitBash/GitHub to be able to stay on track with that.
 ### Dominic
-* 
+* Finishing up the GitHub trailhead
 ### Nate
-* 
+* Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
 # Thursday 4/08
 ### Alex
 * 
