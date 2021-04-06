@@ -5,7 +5,10 @@
 
 # Monday 4/05
 ### Alex
-* 
+
+* Finished security, about halfway through UI implementation
+* Worked to clean data model, adjusted scale to better align with time constraints
+* Researched customization of Lightning Pages - 
 ### Moises
 * Finished security, ran into an issue with Dynamic Forms in UI customization but still managed to implement the other aspects of UI Customization. Might need to look back and polish my fields as well as some security aspects a little bit given Harvey's feedback. 
 ### Dominic
