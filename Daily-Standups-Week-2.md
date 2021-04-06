@@ -6,7 +6,9 @@
 
 During the previous week multiple members had difficulty with estimating the time of tasks, we will be working to try and get a better gauge of our velocity.
 Alex mentioned running into the issue that his starting of the project was delayed initially due to a lack of understanding of data modeling. As a team we went over the individual issues that each of us had, such as the licensing issue, Dynamic Forms, Creating appropriate record types, the complexity of our project's security access. Mainly we went over what went well and what we could/should adjust.
+
 What went well: Our understanding of the concepts is pretty sound and concrete, our implementations of certain aspects is going smoothly, we are using the scrum framework to its full potential in terms of backtracking and fixing what needs to be fixed. 
+
 What we need to adjust: Our velocity needs to be honed in on and we need to give numerical values to our timeframe. Some aspects of security and UI were giving us issues.
 In general we were able to get past all of the roadblocks we came upon given our understanding and  the amount of requirements we had. Our team-work and communication has been useful and helpful. Slowly but surely figuring out the kinks in our cooperation to help us work more in tune with each other and understand each others strengths and weaknesses. 
 
