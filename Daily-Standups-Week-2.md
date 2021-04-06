@@ -3,6 +3,10 @@
 * Additionally/Alternatively, specifying goals for our meeting time during the work day to utilize time better.
 * We should create a system to track our velocity during each phase of the project.
 
+
+During the previous week multiple members had difficulty with estimating the time of tasks, we will be working to try and get a better gauge of our velocity.
+Alex mentioned running into the issue that his starting of the project was delayed initially due to a lack of understanding of data modeling.
+
 # Monday 4/05
 ### Alex
 
