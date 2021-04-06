@@ -1,6 +1,7 @@
 # Retrospection
 * Team meetings were difficult to reliably schedule, so we should find a convenient time that works for everyone.
 * Additionally/Alternatively, specifying goals for our meeting time during the work day to utilize time better.
+* We should create a system to track our velocity during each phase of the project
 
 # Monday 4/05
 ### Alex
