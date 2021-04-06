@@ -16,22 +16,22 @@
 * Still need to implement a new lightning app, and find a reason for object types
 # Tuesday 4/06
 ### Alex
-* 
-### Moises
-* 
-### Dominic
-* 
-### Nate
-* 
-# Wednesday 4/07
-### Alex
 * Took notes regarding the retrospective
 ### Moises
 * Completed the GitHub trailhead as well as looked for new trailheads, getting familiar with Git/GitBash/GitHub to be able to stay on track with that.
 ### Dominic
 * Finishing up the GitHub trailhead
 ### Nate
-* Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
+*  Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
+# Wednesday 4/07
+### Alex
+* 
+### Moises
+* 
+### Dominic
+* 
+### Nate
+*
 # Thursday 4/08
 ### Alex
 * 
