@@ -40,9 +40,9 @@ In general we were able to get past all of the roadblocks we came upon given our
 *  Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
 # Wednesday 4/07
 ### Alex
-* 
+* Making sure I am caught up on Apex, researched tools to achieve process automation. 
 ### Moises
-* 
+* Finished the Apex challenges, brainstormed how I can utilize Apex to adjust my Org. as well as continuing to familiarize myself with imperative programming syntax. 
 ### Dominic
 * Signed the Revature service agreement i.e. past the point of no return.
 ### Nate
