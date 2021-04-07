@@ -46,7 +46,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 * Signed the Revature service agreement i.e. past the point of no return.
 ### Nate
 * Got through all of the Apex challenges from yesterday. 
-###Abdulloh
+### Abdulloh
 *
 
 # Thursday 4/08
@@ -58,8 +58,8 @@ In general we were able to get past all of the roadblocks we came upon given our
 * 
 ### Nate
 * 
-###Abdulloh
-*
+### Abdulloh
+* 
 
 # Friday 4/09
 ### Alex
@@ -70,5 +70,5 @@ In general we were able to get past all of the roadblocks we came upon given our
 * 
 ### Nate
 * 
-###Abdulloh
-*
+### Abdulloh
+* 
