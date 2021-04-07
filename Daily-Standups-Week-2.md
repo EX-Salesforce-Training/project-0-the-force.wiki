@@ -34,7 +34,8 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Moises
 * Completed the GitHub trailhead as well as looked for new trailheads, getting familiar with Git/GitBash/GitHub to be able to stay on track with that.
 ### Dominic
-* Finishing up the GitHub trailhead
+* Finishing up the GitHub trailhead.
+* Worked on APEX coding challenges.
 ### Nate
 *  Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
 # Wednesday 4/07
@@ -43,7 +44,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Moises
 * 
 ### Dominic
-* 
+* Signed the Revature service agreement i.e. past the point of no return.
 ### Nate
 * Got through all of the Apex challenges from yesterday.
 # Thursday 4/08
