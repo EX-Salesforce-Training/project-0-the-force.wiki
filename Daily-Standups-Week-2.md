@@ -45,7 +45,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Dominic
 * 
 ### Nate
-*
+* Got through all of the Apex challenges from yesterday.
 # Thursday 4/08
 ### Alex
 * 
