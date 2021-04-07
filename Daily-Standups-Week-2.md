@@ -37,7 +37,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Nate
 * Did the GitHub module, went into reviewing other trailhead trails on the admin side of the course. Expected to implement trailhead onto the org today.
 
-# Wednesday 4/07
+# Wednesday 4/07 - Abdulloh joins Team Vanquish
 ### Alex
 * Making sure I am caught up on Apex, researched tools to achieve process automation. 
 ### Moises
