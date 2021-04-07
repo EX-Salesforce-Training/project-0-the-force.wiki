@@ -7,6 +7,8 @@
 * 
 ### Nate
 * 
+### Abdulloh
+* 
 # Tuesday 4/20
 ### Alex
 * 
@@ -15,6 +17,8 @@
 ### Dominic
 * 
 ### Nate
+* 
+### Abdulloh
 * 
 # Wednesday 4/21
 ### Alex
@@ -25,6 +29,8 @@
 * 
 ### Nate
 * 
+### Abdulloh
+* 
 # Thursday 4/22
 ### Alex
 * 
@@ -34,6 +40,8 @@
 * 
 ### Nate
 * 
+### Abdulloh
+* 
 # Friday 4/23
 ### Alex
 * 
@@ -42,4 +50,6 @@
 ### Dominic
 * 
 ### Nate
+* 
+### Abdulloh
 * 
