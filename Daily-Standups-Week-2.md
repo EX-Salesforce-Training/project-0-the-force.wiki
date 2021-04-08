@@ -51,15 +51,15 @@ In general we were able to get past all of the roadblocks we came upon given our
 
 # Thursday 4/08
 ### Alex
-* 
+* Finished implementing some changes to the app, researched different ways to implement triggers process automation. 
 ### Moises
-* 
+* Finished the challenge and worked on trailheads to try and continue getting familiar with imperative programming. 
 ### Dominic
-* 
+* Studying apex to understand imperative programming concepts. 
 ### Nate
-* 
+* Completed the challenges and got through the apex trailheads, started the triggers trailhead. 
 ### Abdulloh
-* 
+* Worked on challenge VI, came to a roadblock when trying to overload a constructor when implementing an interface. 
 
 # Friday 4/09
 ### Alex
