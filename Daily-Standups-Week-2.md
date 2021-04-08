@@ -53,7 +53,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Alex
 * Finished implementing some changes to the app, researched different ways to implement triggers process automation. 
 ### Moises
-* Finished the challenge and worked on trailheads to try and continue getting familiar with imperative programming. 
+* Finishing the challenges and worked on trailheads to try and continue getting familiar with imperative programming. 
 ### Dominic
 * Studying apex to understand imperative programming concepts. 
 ### Nate
