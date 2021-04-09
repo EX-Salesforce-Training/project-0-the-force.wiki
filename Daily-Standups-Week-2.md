@@ -65,7 +65,7 @@ In general we were able to get past all of the roadblocks we came upon given our
 ### Alex
 * Gone through and worked on trailheads to build on this weeks content. Written one trigger and tested it. 
 ### Moises
-* 
+* Finished the apex triggers trailhead as well as some other apex basics to prepare for next week's examination. Started choosing where to apply triggers. 
 ### Dominic
 * Worked on Apex trailheads to solidify the content learned this week. 
 ### Nate
