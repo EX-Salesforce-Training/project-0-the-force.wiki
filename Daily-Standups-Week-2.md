@@ -63,12 +63,12 @@ In general we were able to get past all of the roadblocks we came upon given our
 
 # Friday 4/09
 ### Alex
-* 
+* Gone through and worked on trailheads to build on this weeks content. Written one trigger and tested it. 
 ### Moises
 * 
 ### Dominic
-* 
+* Worked on Apex trailheads to solidify the content learned this week. 
 ### Nate
-* 
+* Issue with finding where to apply triggers, but figured it out and have a plan to implement. 
 ### Abdulloh
-* 
+* Finished UI customization, made page layouts and created the lightning app for the org. Started on triggers. 
