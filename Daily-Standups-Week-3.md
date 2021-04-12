@@ -5,7 +5,7 @@
 * 
 ### Dominic
 * Finished Apex Trailheads, feeling caught up in terms of coding skills.
-* Coded one trigger, handler, and test (100%)
+* Coded one trigger, handler, and test (100%).
 ### Nate
 * 
 ### Abdulloh
