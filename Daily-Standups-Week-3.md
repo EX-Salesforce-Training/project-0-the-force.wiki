@@ -1,15 +1,22 @@
 # Monday 4/12
 ### Alex
-* 
+* Spent most time on project
+* Created 3 triggers with 100% code coverage
+* Still need to divide the triggers out into handlers
 ### Moises
-* 
+* ### Moises
+* Triggers are ready to be implemented, but still need to be tested.
+* Focused on studying for exam
 ### Dominic
 * Finished Apex Trailheads, feeling caught up in terms of coding skills.
 * Coded one trigger, handler, and test (100%).
 ### Nate
-* 
+* Worked through APEX trailheads
+* Successfully created 1 trigger with test coverage, but needs
 ### Abdulloh
-* 
+* Wrote triggers and tests successfully
+* Roadblock: writing tests is causing issues with handlers
+* Created branch and pushed code to github
 # Tuesday 4/13
 ### Alex
 * 
