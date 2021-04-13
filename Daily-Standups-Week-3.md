@@ -1,3 +1,6 @@
+# Retrospective
+
+
 # Monday 4/12
 ### Alex
 * Spent most time on project
@@ -24,7 +27,7 @@
 * Tests need a little more fleshing out
 * Revised org to prep for future project phases
 ### Moises
-* 
+* Having trouble conceptualizing and designing triggers and their functionality
 ### Dominic
 * Designed the base logic for new trigger
 * Planning to revise org for presentation
