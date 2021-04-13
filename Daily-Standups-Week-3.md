@@ -26,11 +26,13 @@
 ### Moises
 * 
 ### Dominic
-* 
+* Designed the base logic for new trigger
+* Planning to revise org for presentation
 ### Nate
-* 
+* Completed three triggers and reached 75% coverage
+* Can still flesh out some of the tests for best practices
 ### Abdulloh
-* 
+* Still working on triggers for submission on Wednesday
 # Wednesday 4/14
 ### Alex
 * 
