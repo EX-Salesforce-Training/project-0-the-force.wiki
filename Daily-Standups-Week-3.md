@@ -19,7 +19,10 @@
 * Created branch and pushed code to github
 # Tuesday 4/13
 ### Alex
-* 
+* Reviewed Friday material
+* successfully created three triggers with tests
+* Tests need a little more fleshing out
+* Revised org to prep for future project phases
 ### Moises
 * 
 ### Dominic
