@@ -1,5 +1,7 @@
 # Retrospective
-
+We had a lot of success when cooperating on each other's code solutions.
+We may need to reevaluate our story point assignment methods. Velocity seemed a little inconsistent just based on the differences in each member's assignments and achieved velocity. 
+Many of our individual roadblocks involved SOQL queries, their capabilities, and limits.
 
 # Monday 4/12
 ### Alex
