@@ -40,15 +40,19 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Still working on triggers for submission on Wednesday
 # Wednesday 4/14
 ### Alex
-* 
+* Diagramed automation ideas for the org
+* Looked ahead at what other functions will need to be implemented in the org for the future.
+* Considered which triggers can better be implemented with process automation
 ### Moises
-* 
+* Brainstorming process automation and approval process uses in the org
 ### Dominic
-* 
+* Finished coding second trigger and tests
+* Roadblock in testing where the test always came back with the same coverage regardless of assertion
 ### Nate
-* 
+* Started considering process automation to replace some triggers, but ultimately planning to keep the bigger one. 
 ### Abdulloh
-* 
+* Having issues in the testing, an exception on the assertion that needs to be resolved.
+* Need to revise trigger code
 # Thursday 4/15
 ### Alex
 * 
