@@ -9,7 +9,6 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Created 3 triggers with 100% code coverage
 * Still need to divide the triggers out into handlers
 ### Moises
-* ### Moises
 * Triggers are ready to be implemented, but still need to be tested.
 * Focused on studying for exam
 ### Dominic
@@ -50,6 +49,7 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Roadblock in testing where the test always came back with the same coverage regardless of assertion
 ### Nate
 * Started considering process automation to replace some triggers, but ultimately planning to keep the bigger one. 
+* Need to review approval processes.
 ### Abdulloh
 * Having issues in the testing, an exception on the assertion that needs to be resolved.
 * Need to revise trigger code
