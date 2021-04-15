@@ -55,7 +55,9 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Need to revise trigger code
 # Thursday 4/15
 ### Alex
-* 
+* Working on revising org, validation rules finished
+* Roadblock: can't get homepage for app to display on the app itself
+* Still need to implement automation
 ### Moises
 * 
 ### Dominic
@@ -63,15 +65,19 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 ### Nate
 * 
 ### Abdulloh
-* 
+* Finished trigger code pushed changes to github
+* Still need to implement automation
 # Friday 4/16
 ### Alex
 * 
 ### Moises
-* 
+* Reviewed trailheads for validation and automation
+* Planning to design automation by the end of the day
 ### Dominic
+* Reviewed trailheads for automation
 * 
 ### Nate
-* 
+* Reviewed the types of automation and trailheads.
+* **It's likely important to know the differences between methods of automation, and their use cases.**
 ### Abdulloh
-* 
+* identified the vertical slice of his company that will be focused on for future development
