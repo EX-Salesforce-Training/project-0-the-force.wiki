@@ -85,8 +85,10 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Determined user stories to help identify use cases for automation
 * Planned out automation for generating and naming clones, and testing for alien invasion
 ### Nate
-* 
+* Created work flows for outbound and email alerts
+* Begun implementing processes and flow, and linking them together to automate prisoner schedule changes
+* Planning to implement approval process for scheduling
 ### Abdulloh
 * Shaved his beard, it was admired by all.
 * Decided how to implement approval process and validation rules into org.
-* PLanning to finish implimentation of those today, and reaest of automation on Saturday.
+* Planning to finish implementation of those today, and rest of automation on Saturday.
