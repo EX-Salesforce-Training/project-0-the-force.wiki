@@ -72,13 +72,20 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * identified the vertical slice of his company that will be focused on for future development
 # Friday 4/16
 ### Alex
-* 
+* Finished both process automations and flows
+* Still working on approval processes and where to implement them
+* Planning to revise org to make it somewhat cohesive and identify a vertical slice to focus on
 ### Moises
-* 
+* Did validation rules
+* reviewed process builder and approval process trailheads
+* Expecting to have automation fully finished by tomorrow, process builder, approval processes
+* Tomorrow planning to finish flows
 ### Dominic
 * 
 * 
 ### Nate
 * 
 ### Abdulloh
-* 
+* Shaved his beard, it was admired by all.
+* Decided how to implement approval process and validation rules into org.
+* PLanning to finish implimentation of those today, and reaest of automation on Saturday.
