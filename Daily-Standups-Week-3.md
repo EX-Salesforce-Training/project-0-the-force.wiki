@@ -81,8 +81,9 @@ Many of our individual roadblocks involved SOQL queries, their capabilities, and
 * Expecting to have automation fully finished by tomorrow, process builder, approval processes
 * Tomorrow planning to finish flows
 ### Dominic
-* 
-* 
+* Finished revising org and data modelling into space mining rig
+* Determined user stories to help identify use cases for automation
+* Planned out automation for generating and naming clones, and testing for alien invasion
 ### Nate
 * 
 ### Abdulloh
