@@ -1,14 +1,19 @@
 # Monday 4/19
+### Retrospective
+
 ### Alex
 * 
 ### Moises
 * 
 ### Dominic
-* 
+* Finished revising project data modeling and security
+* Working on process automation, turned out to be somewhat complicated
 ### Nate
 * 
 ### Abdulloh
-* 
+* Finished both validation rules and approval processes
+* Working on workflows and process builder
+* Begun planning presentation
 # Tuesday 4/20
 ### Alex
 * 
