@@ -2,7 +2,9 @@
 ### Retrospective
 
 ### Alex
-* 
+* Redid large sections of org with the ability to live-demo in mind, making it presentation friendly
+* Completed most process automation requirements
+* Need to finish off another Flow and Approval Process
 ### Moises
 * 
 ### Dominic
