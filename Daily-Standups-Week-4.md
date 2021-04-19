@@ -11,7 +11,7 @@
 ### Nate
 * 
 ### Abdulloh
-* Finished both validation rules and approval processes
+* Finished both validation rules, approval processes, and flows
 * Working on workflows and process builder
 * Begun planning presentation
 # Tuesday 4/20
