@@ -23,15 +23,15 @@ Several of us ran into a roadblock in attempting to test our approval processes 
 * Begun planning presentation
 # Tuesday 4/20
 ### Alex
-* 
+* Completed org and began trying the timing of presentation
 ### Moises
-* 
+* Final polishing of org - finishing presentation & adjusting slides
 ### Dominic
-* 
+* Expanded org last night, finishing additional features and working on presentation
 ### Nate
-* 
+* Completed slides - 4 - plans to work on lightning app & homepage to improve UI
 ### Abdulloh
-* 
+* Completed work on org - working now on developing presentation
 # Wednesday 4/21
 ### Alex
 * 
