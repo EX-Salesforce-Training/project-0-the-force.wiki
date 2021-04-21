@@ -34,15 +34,15 @@ Several of us ran into a roadblock in attempting to test our approval processes 
 * Completed work on org - working now on developing presentation
 # Wednesday 4/21
 ### Alex
-* 
+* Just generally killing it with Project Zero presentations.
 ### Moises
-* 
+* Just generally killing it with Project Zero presentations.
 ### Dominic
-* 
+* Just generally killing it with Project Zero presentations.
 ### Nate
-* 
+* Just generally killing it with Project Zero presentations.
 ### Abdulloh
-* 
+* Just generally killing it with Project Zero presentations.
 # Thursday 4/22
 ### Alex
 * 
