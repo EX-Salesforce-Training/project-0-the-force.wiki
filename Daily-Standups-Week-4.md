@@ -45,15 +45,15 @@ Several of us ran into a roadblock in attempting to test our approval processes 
 * Just generally killing it with Project Zero presentations.
 # Thursday 4/22
 ### Alex
-* 
+* Experience trailheads & pitched 3 exp site ideas
 ### Moises
-* 
+* Worked on studying web tools
 ### Dominic
-* 
+* Reviewed web tools
 ### Nate
-* 
+* Looked in to experience trailheads
 ### Abdulloh
-* 
+* Trailhead for Visualforce 
 # Friday 4/23
 ### Alex
 * 
