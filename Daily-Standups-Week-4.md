@@ -56,12 +56,12 @@ Several of us ran into a roadblock in attempting to test our approval processes 
 * Trailhead for Visualforce 
 # Friday 4/23
 ### Alex
-* 
+* Wireframe - VF trailhead
 ### Moises
-* 
+* TH - VF, Web Tools
 ### Dominic
-* 
+* Experience cloud - VF trailhead
 ### Nate
-* 
+* VF trailhead - working on finishing wireframes - finished experiences TH
 ### Abdulloh
-* 
+* VF trailhead, experiences
