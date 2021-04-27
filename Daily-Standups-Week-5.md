@@ -1,4 +1,4 @@
-RETROSPECTIVE GOES HERE:
+* RETROSPECTIVE GOES HERE:
 
 Things that went well:
 Presentations themselves. We all did a good job presenting what we had for project 0. None of us ran into any serious issues during the slides or the demos. 
