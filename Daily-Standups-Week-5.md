@@ -20,7 +20,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Nate
 * 
 ### Abdulloh
-* 
+* Worked on the visualforce trailhead. Studied for Monday exams. Studied the material for the Admin exam. 
 # Tuesday 4/27
 ### Alex
 * Researched deploying VSF pages on lightning platform
@@ -36,7 +36,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 * group study for QC
 * Next: Research file structure, Linter, general VSC setup for team
 ### Abdulloh
-* 
+* Worked on more trailheads. Studied for QC. Will work on creating separate branch and authorizing the org for VSC today. 
 # Wednesday 4/28
 ### Alex
 * 
