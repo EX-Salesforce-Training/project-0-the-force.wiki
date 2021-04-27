@@ -14,7 +14,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Alex
 * 
 ### Moises
-* 
+* Focused on studying for exams and 1-on-1s, kept working on VSF trailheads as well as studied for my admin cert
 ### Dominic
 * Studied Visualforce Trailheads, getting up to speed on VF syntax and usage.
 ### Nate
