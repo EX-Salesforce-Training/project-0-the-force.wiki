@@ -5,7 +5,7 @@ Presentations themselves. We all did a good job presenting what we had for proje
 Presenting the presentations to each other the night before also helped me a lot. 
 
 Things that didnt go well:
-Paired programming didnt work out as intended as Moises and I were able to follow along with Nate but Dom was not able to follow along with Alex.
+Paired programming didnt work out as intended as Moises and Abdulloh were able to follow along with Nate but Dom was not able to follow along with Alex.
 
 Things we need to do: Focus more on tracking and documenting our progress through our kanban, start getting our VSF code up and running on our git repository.
 
