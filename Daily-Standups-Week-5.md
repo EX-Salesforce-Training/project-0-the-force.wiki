@@ -23,13 +23,18 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 * 
 # Tuesday 4/27
 ### Alex
-* 
+* Researched deploying VSF pages on lightning platform
 ### Moises
-* 
+* Group studied for Admin and QC
+* Set up kanban board, created all necessary template cards
+* Did trailheads for experience basics and VSF pages
 ### Dominic
-* 
+* Studied for QC and admin
+* Next: Set up org experience and authorize github implimentation.
 ### Nate
-* 
+* Studied for exam with focus on sales and service clouds
+* group study for QC
+* Next: Research file structure, Linter, general VSC setup for team
 ### Abdulloh
 * 
 # Wednesday 4/28
