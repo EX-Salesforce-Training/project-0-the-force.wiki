@@ -18,7 +18,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Dominic
 * 
 ### Nate
-* 
+* Over the weekend studied for admin exam
 ### Abdulloh
 * 
 # Tuesday 4/27
@@ -30,7 +30,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 * Did trailheads for experience basics and VSF pages
 ### Dominic
 * Studied for QC and admin
-* Next: Set up org experience and authorize github implimentation.
+* Next: Set up org experience and authorize github implementation.
 ### Nate
 * Studied for exam with focus on sales and service clouds
 * group study for QC
