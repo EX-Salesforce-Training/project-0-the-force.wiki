@@ -14,7 +14,7 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Alex
 * 
 ### Moises
-* 
+* Focused on catching up in terms of the programmatic aspect of salesforce, studied for weekly exams, admin cert, and 1-on-1s
 ### Dominic
 * 
 ### Nate
