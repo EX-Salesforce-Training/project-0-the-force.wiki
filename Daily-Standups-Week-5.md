@@ -1,4 +1,4 @@
-* RETROSPECTIVE GOES HERE:
+RETROSPECTIVE GOES HERE:
 
 Things that went well:
 Presentations themselves. We all did a good job presenting what we had for project 0. None of us ran into any serious issues during the slides or the demos. 
@@ -14,11 +14,11 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Alex
 * 
 ### Moises
-* Focused on catching up in terms of the programmatic aspect of salesforce, studied for weekly exams, admin cert, and 1-on-1s
-### Dominic
 * 
+### Dominic
+* Studied Visualforce Trailheads, getting up to speed on VF syntax and usage.
 ### Nate
-* Over the weekend studied for admin exam
+* 
 ### Abdulloh
 * 
 # Tuesday 4/27
