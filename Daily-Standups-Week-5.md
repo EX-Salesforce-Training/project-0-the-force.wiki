@@ -43,7 +43,8 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Moises
 * 
 ### Dominic
-* 
+* Planned Project1 development
+* Continued to developer Visualforce skills
 ### Nate
 * 
 ### Abdulloh
