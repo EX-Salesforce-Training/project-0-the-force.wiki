@@ -47,7 +47,9 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 ### Nate
 * 
 ### Abdulloh
-* 
+* Setup own branch and also setup visual studio code with a local copy of our project 1 repo. Roadblock was adding custom object
+and such to my own individual playground. 
+* Plan on just making the webpage from a different playground just so I can have something started. 
 # Thursday 4/29
 ### Alex
 * 
