@@ -43,12 +43,13 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 * Created website design through figma
 ### Moises
 * Colaborated with Alex on figma page design
+* Set up VSCode source control as well as personal dev branch.
 ### Dominic
 * Planned Project1 development
 * Continued to developer Visualforce skills
 ### Nate
 * Set up VScode org authorization through SFDX
-* Roadblock
+* Roadblock: importing and redeploying custom componenets to new org due to dependencies and also box.png
 ### Abdulloh
 * Setup own branch and also setup visual studio code with a local copy of our project 1 repo. Roadblock was adding custom object
 and such to my own individual playground. 
