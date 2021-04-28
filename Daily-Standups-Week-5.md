@@ -39,14 +39,16 @@ Things we need to do: Focus more on tracking and documenting our progress throug
 * Worked on more trailheads. Studied for QC. Will work on creating separate branch and authorizing the org for VSC today. 
 # Wednesday 4/28
 ### Alex
-* 
+* Set up VScode source control and branch.
+* Created website design through figma
 ### Moises
-* 
+* Colaborated with Alex on figma page design
 ### Dominic
 * Planned Project1 development
 * Continued to developer Visualforce skills
 ### Nate
-* 
+* Set up VScode org authorization through SFDX
+* Roadblock
 ### Abdulloh
 * Setup own branch and also setup visual studio code with a local copy of our project 1 repo. Roadblock was adding custom object
 and such to my own individual playground. 
