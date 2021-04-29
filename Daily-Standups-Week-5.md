@@ -70,7 +70,7 @@ and such to my own individual playground.
 ### Nate
 * Set up experience templates with Alex
 * Finished manifest and repo now contains deployable org components
-* Planning to start VF pages today
+* Planning to start VF pages that will interact with inventory object
 ### Abdulloh
 * Created basic VF page for submitting a case
 * Needs to gather requirements for web case submission for controller
