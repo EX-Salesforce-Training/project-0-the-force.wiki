@@ -72,7 +72,8 @@ and such to my own individual playground.
 * Finished manifest and repo now contains deployable org components
 * Planning to start VF pages today
 ### Abdulloh
-* 
+* Created basic VF page for submitting a case
+* Needs to gather requirements for web case submission for controller
 # Friday 4/30
 ### Alex
 * 
