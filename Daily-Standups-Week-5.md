@@ -56,13 +56,21 @@ and such to my own individual playground.
 * Plan on just making the webpage from a different playground just so I can have something started. 
 # Thursday 4/29
 ### Alex
-* 
+* Worked on Admin cert study
+* Helped get experience pages started
+* started researching issues the team had with VF page deployment
+* Planning Account page
 ### Moises
-* 
+* Took admin practice exam, but still needs to study more
+* Planning to make basic page with VF styling and controller
 ### Dominic
-* 
+* Finished VF trails done
+* Confident in creating a VF page now
+* Planning to create page today
 ### Nate
-* 
+* Set up experience templates with Alex
+* Finished manifest and repo now contains deployable org components
+* Planning to start VF pages today
 ### Abdulloh
 * 
 # Friday 4/30
