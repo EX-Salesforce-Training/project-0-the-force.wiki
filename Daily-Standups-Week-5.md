@@ -76,12 +76,17 @@ and such to my own individual playground.
 * Needs to gather requirements for web case submission for controller
 # Friday 4/30
 ### Alex
-* 
+* Successfully deployed org to sandbox
 ### Moises
-* 
+* Spent most of the day exploring experience/community functionality. 
+* Successfully deployed to new playground
 ### Dominic
-* 
+* Studied admin with group practice exam
+* successfully updated branch and deployed to org
+* Discussed best use of time for today, planned to split into individual time and spend group time on admin study. 
 ### Nate
-* 
+* Eventually got everyone's org successfully deployed to sandbox and fixed github being stupid.
+* It was a great time, I had a lot of fun.
 ### Abdulloh
-* 
+* Fixed branch issues and successfully deployed source to org.
+* completed admin topical practice exam with group
