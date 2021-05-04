@@ -1,5 +1,7 @@
 # RETROSPECTIVE: 
-
+Good: I watched the recordings and this helped a lot with understanding topics and taking notes. Also, setting up vscode and git and org all together in zoom worked well with nate walking everyone through the process. 
+Somethings we can improve: maybe not give so much time for studying for qc and 1on1s during class and just work on project while we wait for the 1-on-1s. Our pair programming has been helping us get through certain roadblocks and group studies have helped our evaluation and cert scores improve.
+Needs improvement: Had slight issues with the balancing of our tasks, this week we tended to focus on admin due to it being a higher priority, but because of that our project 1 did not get as much time as we had hoped; maybe not give so much time for studying for qc and 1on1s during class and just work on project while we wait for the 1on1s. 
 
 # Monday 5/03
 ### Alex
