@@ -24,15 +24,20 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 
 # Tuesday 5/04
 ### Alex
-* 
+* Redesigned VF page from scratch to display contact and billing info; implements a controller extension.
+* Working on styling an integration.
 ### Moises
-* 
+* Page functionality complete; need to add controller extension.
+* Needs testing and styling.
 ### Dominic
-* 
+* Page mostly complete
 ### Nate
-* 
+* Completed APEX portion and testing for controller; need some manual testing for page.
 ### Abdulloh
-* 
+* Finished page functionality but need a controller extension.
+* Needs testing and styling.
+### GROUP
+Need
 
 # Wednesday 5/05
 ### Alex
