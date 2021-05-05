@@ -36,8 +36,6 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 ### Abdulloh
 * Finished page functionality but need a controller extension.
 * Needs testing and styling.
-### GROUP
-Need
 
 # Wednesday 5/05
 ### Alex
