@@ -47,7 +47,7 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 ### Nate
 * 
 ### Abdulloh
-* 
+* Worked on finishing touches on Support page. Made last few styling changes. Worked with group on practicing the demo and presentation. 
 
 # Thursday 5/06
 ### Alex
